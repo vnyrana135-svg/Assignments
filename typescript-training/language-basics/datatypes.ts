@@ -64,7 +64,7 @@ interface empInfo {
 
 //storing the data
 let empDetails : empInfo = {
-    "empName": "Bharath",
+    "empName" : "Bharath",
     "empId": 1234,
     "visaStatus": true,
     "address": {
@@ -72,6 +72,9 @@ let empDetails : empInfo = {
         "state": "Telangana"
     }
 }
+
+console.log(empDetails.address);
+console.log(empDetails.empName);
 
 //Array => Array can store a list of values. 
 let fruits : string []= ["Apple", "Banana", "Mango", "Grapes"];
@@ -142,4 +145,4 @@ console.log(currentDate.getDate());//23
 console.log(currentDate.getHours());//21
 console.log(currentDate.getMinutes());//08
 console.log(currentDate.getSeconds());//33
-console.log(currentDate.getDay());//0-6 (0=Sunday, 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday)
+console.log(currentDate.getDay());//0-6 (0=Sunday, 1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday) 
