@@ -96,7 +96,7 @@ for (let fruit of fruits) {
 console.log("**********Reverse the values within the array**********");
 fruits.reverse();
 console.log(fruits);
-
+// or
 for (let i:number=fruits.length-1; i>=0; i--){
     console.log(fruits[i]);
 }

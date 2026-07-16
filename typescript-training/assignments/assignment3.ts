@@ -1,3 +1,9 @@
+/* Create two arrays to store student names ["Suresh","Mahesh","Naresh"] and
+marks [75, 80, 82] Add 10 marks to each students using assignment operators and
+store it into another array, after adding 10 marks identify the average marks of all
+students
+ */
+
 // Create array to store student names
 const studentNames: string [] = ["Suresh","Mahesh","Naresh"];
 

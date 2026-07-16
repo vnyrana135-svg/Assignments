@@ -58,7 +58,7 @@ while(j>0){
 
 //Array
 let fruits : string []= ["Apple", "Banana", "Mango", "Grapes"];
-
+,
 //normal for loop
 for(let i:number =0 ; i<fruits.length ;i++){
     console.log(fruits[i]);
@@ -89,6 +89,7 @@ interface empInfo {
     }
 }
 
+
 //storing the data
 let empDetails : empInfo = {
     "empName": "Bharath",
@@ -105,15 +106,17 @@ for(let key in empDetails){
     console.log(empDetails[key as keyof empInfo]);
 }
 
+
 //do..while loop => Execute the block of code at least once, even when the condition is not satisfied.
-
-//Syntax : do{
-//  code to execute
-//}while(condition-to-start)
-
-// console.log("do..while loop example");
-// let x : number = 0;
+// Syntax : 
 // do{
-//     console.log("Refresh the Page");
-//     x++;
-// }while(x > 0);
+//  code to execute
+// }while(condition-to-start)
+
+
+console.log("do..while loop example");
+let x : number = 0;
+do{
+    console.log("Refresh the Page");
+    x++;
+}while(x > 0);
