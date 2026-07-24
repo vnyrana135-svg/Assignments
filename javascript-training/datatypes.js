@@ -98,8 +98,6 @@ console.log(empData.address.city);
 console.log(empData["empId"]); // objectName["keyName"] = value
 console.log(empData["address"]["city"]); // objectName["keyName"]["keyName"] = value
 
-
-
 let key = "empName";
 console.log(empData[key]); //Bharath
 console.log(empData.key); //undefined

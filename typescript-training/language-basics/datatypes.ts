@@ -14,6 +14,7 @@ let empId: number = 1234;
 // empId = "Bharath";
 console.log(empId);
 
+
 let hikePercentage: number = 98.23;
 
 // string => The data type that can store text, characters, words, sentences, etc. It is always enclosed within single or double quotes or backticks.

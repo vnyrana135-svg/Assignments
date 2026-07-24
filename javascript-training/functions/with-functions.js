@@ -17,6 +17,7 @@ loginIntoApplication("Edge", "Manisha", "Manisha123");
 console.log("Verify the home page is displayed");
 console.log("Navigate to the account statement page");
 console.log("Verify the account statement is displayed with the following details:");
+console.log("name of the customer is Vinay and account is HDFC");
 logoutAndCloseBrowser();
 
 
@@ -32,6 +33,7 @@ function getAccountBalance() {
     let accountBalance = 100000;
     return accountBalance;
 }
+
 
 // function loginIntoApplicationInChrome(){
 //     console.log("Launch the Chrome Browser");
